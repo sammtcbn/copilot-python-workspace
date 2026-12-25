@@ -40,10 +40,10 @@ description: 翻譯 PDF、Word、Markdown 等技術文件時的規範與流程�
 - 盡量維持原文件的章節順序、分欄、頁首/頁尾與頁面配置；多欄版面可用無框線表格重建。
 - 條列項目維持條列，不要合併成段落。
 - 頁首/頁尾的機密標記原樣保留（如 `Confidential / 機密`、`Preliminary`、`NDA Required`）。
-- **字型與階層（Word 輸出專用）**：
+- 字型與階層（Word 輸出專用）：
   - 章節標題必須套用 Word 內建的標題樣式（Heading 1 / 2 / 3），方便自動產生目錄。
-  - 中文字型優先使用 **微軟正黑體（Microsoft JhengHei）。
-  - 英文與數字優先使用 **Calibri** 或 **Arial**；程式碼、暫存器與指令區塊使用等寬字型（如 **Consolas** 或 **Courier New**）。
+  - 中文字型優先使用 微軟正黑體（Microsoft JhengHei）。
+  - 英文與數字優先使用 Calibri 或 Arial；程式碼、暫存器與指令區塊使用等寬字型（如 Consolas 或 Courier New）。
 
 ## 輸出規範與完成摘要
 - 輸出檔名：預設為 `<原檔名>_zh-TW_byAI.docx`，存放在原檔同一資料夾，不覆蓋原檔。
